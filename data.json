@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23T20:42-03:00",
-"status": {"brasileirao": "ok", "canais": "erro", "copas": "ok", "noticias": "ok", "videos": "ok"},
+"updated": "2026-12-24T02:55-03:00",
+"status": {"brasileirao": "ok", "canais": "erro", "copas": "ok", "noticias": "ok", "videos": "erro"},
 "table": [
 [1, "Flamengo", 82, 38, 24, 10, 4, 76, 33, 43],
 [2, "Palmeiras", 75, 38, 21, 12, 5, 65, 30, 35],
